@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Selected projects in deep learning, explainable AI and data analysis. Each card links to its code on GitHub.
+description: The code of my master’s thesis and selected projects from my MSc courses, in deep learning, explainable AI and data analysis. Each card links to its code on GitHub.
 nav: true
 nav_order: 3
 horizontal: false

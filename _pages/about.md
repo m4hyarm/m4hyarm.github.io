@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Guest researcher at <a href='https://ewi-psy.fu-berlin.de/en/psychologie/arbeitsbereiche/neural_dyn_of_vis_cog/'>Freie Universität Berlin</a>. Based in Berlin, Germany.
+subtitle: AI and neuroscience researcher. Based in Berlin, Germany.
 
 profile:
   align: right
@@ -25,8 +25,8 @@ latest_posts:
 
 I work with deep learning models for video and images, and test how closely they match recordings from the human brain.
 
-I’m a guest researcher in Radoslaw Cichy’s [Neural Dynamics of Visual Cognition lab](https://ewi-psy.fu-berlin.de/en/psychologie/arbeitsbereiche/neural_dyn_of_vis_cog/) at Freie Universität Berlin, where I compare video and image models with EEG and fMRI responses to naturalistic videos. Before that, I did an MSc in Artificial Intelligence at the University of Tehran. My thesis used EEG to compare how the brain represents videos and still images.
+I spent 2026 as a guest researcher in Radoslaw Cichy’s [Neural Dynamics of Visual Cognition lab](https://ewi-psy.fu-berlin.de/en/psychologie/arbeitsbereiche/neural_dyn_of_vis_cog/) at Freie Universität Berlin, where I compared about 100 pretrained video and image models with EEG responses to naturalistic videos. Before that, I did an MSc in Computer Engineering (Artificial Intelligence) at the University of Tehran. For my thesis, I recorded EEG from 30 people to compare how the brain represents videos and still images ([code](https://github.com/m4hyarm/hvu-eeg-decoding)).
 
 Most of my work is in Python and PyTorch, from collecting and cleaning data to training models and analysing the results. I’m most interested in video understanding, computer vision, explainable AI and computational neuroscience.
 
-**I’m available from early 2027** and open to research and engineering positions in machine learning and neuroscience. If my background fits what you are working on, please [get in touch](mailto:m4hyarm@gmail.com).
+**I’m available from January 2027** and open to positions in machine learning, data science and neuroscience, in companies and in research. If my background fits what you are working on, please [get in touch](mailto:m4hyarm@gmail.com).

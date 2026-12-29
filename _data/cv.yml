@@ -1,10 +1,10 @@
 cv:
   name: Mahyar Maleki
-  label: Guest researcher, Freie Universität Berlin
+  label: AI and Neuroscience Researcher
   email: m4hyarm@gmail.com
   location: Berlin, Germany
   image: ""
-  summary: Guest researcher at Freie Universität Berlin, working with deep learning models for video and images and comparing them with EEG and fMRI recordings from the human brain. I hold an MSc in Artificial Intelligence from the University of Tehran, where my thesis used EEG to study how the brain represents videos and still images. My work combines machine learning, data analysis and cognitive neuroscience, mostly in Python and PyTorch. I’m available from early 2027 and open to research and engineering positions in machine learning and neuroscience.
+  summary: AI and neuroscience researcher in Berlin. I spent 2026 as a guest researcher at Freie Universität Berlin, comparing about 100 pretrained video and image models with EEG recordings from the human brain. I hold an MSc in Computer Engineering (Artificial Intelligence) from the University of Tehran, where my thesis used EEG to study how the brain represents videos and still images. My work combines machine learning, data analysis and cognitive neuroscience, mostly in Python and PyTorch. I’m available from January 2027 and open to positions in machine learning, data science and neuroscience, in companies and in research.
 
   social_networks:
     - network: GitHub
@@ -24,7 +24,7 @@ cv:
         score: "GPA 3.65/4"
         highlights:
           - "Thesis: Comparing Representation of Video and Still Images in Brain with EEG Signals"
-          - "Supervisor: Dr. Mohammad-Reza A. Dehaqani"
+          - "Supervisor: Prof. Mohammad-Reza A. Dehaqani"
 
       - institution: Imam Khomeini International University
         location: Qazvin, Iran
@@ -37,28 +37,26 @@ cv:
       - company: Neural Dynamics of Visual Cognition Lab, Freie Universität Berlin
         position: Guest Researcher
         location: Berlin, Germany
-        start_date: 2026-01
-        end_date: present
-        summary: Investigating how temporal information shapes visual recognition, comparing video and image models with EEG and fMRI responses to naturalistic videos.
+        date: 2026
+        summary: Compared about 100 pretrained video and image models with EEG responses to naturalistic videos, to test how temporal information shapes visual recognition.
         highlights:
           - "Supervisor: Prof. Radoslaw M. Cichy"
           - Funded by a one-year research scholarship from Freie Universität Berlin
+
+      - position: Freelance projects and relocation to Germany
+        start_date: 2024
+        end_date: 2025
+        summary: A few projects, one of them on reading ID cards from photos (OCR).
 
       - company: Convergent Technologies Research Center, University of Tehran
         position: Research Assistant
         location: Tehran, Iran
         start_date: 2022
         end_date: 2024
-        summary: Master’s thesis research on brain representations of videos and still images using EEG.
+        summary: "Master’s thesis research on brain representations of videos and still images: designed the experiment, recorded EEG from 30 participants, and built the analysis from the raw signals to time-resolved decoding."
         highlights:
-          - "Supervisor: Dr. Mohammad-Reza A. Dehaqani"
-
-      - company: Convergent Technologies Research Center, University of Tehran
-        position: Research Assistant
-        location: Tehran, Iran
-        start_date: 2022
-        end_date: 2023
-        summary: Brain data analysis and machine learning for a brain–machine interface project aimed at supporting users with autism spectrum disorder.
+          - "Supervisor: Prof. Mohammad-Reza A. Dehaqani"
+          - "Code on [GitHub](https://github.com/m4hyarm/hvu-eeg-decoding)"
 
     Publications:
       - title: Brain-Aligned Multi-Stream Video Transformers with Sparse Self-Selection
@@ -75,7 +73,7 @@ cv:
       - bullet: "**Introduction to FieldTrip**, CuttingEEG workshop, Tehran (October 2023)."
       - bullet: "**Statistical Inference**, University of Tehran (Spring and Fall 2023): mentored students on probability distributions in R."
       - bullet: "**Computational Neuroscience**, Neuromatch Academy (July 2023)."
-      - bullet: "**Deep Neural Networks**, University of Tehran (Spring 2023): created instructional videos on PyTorch for CNNs."
+      - bullet: "**Deep Neural Networks**, University of Tehran (Spring 2023): created instructional videos and a hands-on notebook on PyTorch for CNNs."
 
     Awards:
       - title: Ranked 42nd of about 12,000 in Iran’s national master’s entrance exam
@@ -88,7 +86,7 @@ cv:
     Skills:
       - name: Programming
         icon: fa-solid fa-code
-        keywords: "Python, SQL, R, MATLAB, Git"
+        keywords: "Python, MATLAB, Git, basic SQL and R"
       - name: Deep learning
         icon: fa-solid fa-brain
         keywords: "PyTorch, TensorFlow, Hugging Face Transformers, MMAction, CNNs, U-Net, Transformers"
@@ -100,7 +98,7 @@ cv:
         keywords: "LIME, SHAP, out-of-distribution detection, backdoor detection"
       - name: Tools
         icon: fa-solid fa-screwdriver-wrench
-        keywords: "Linux, HPC clusters, Hydra/OmegaConf, Jupyter"
+        keywords: "Linux, HPC clusters (Slurm), Hydra/OmegaConf, Jupyter, OpenCV"
       - name: Neuroscience
         icon: fa-solid fa-wave-square
         keywords: "EEGLAB, FieldTrip, Net2Brain, PsychoPy, Psychtoolbox, RSA, decoding"
@@ -109,9 +107,9 @@ cv:
       - name: Persian
         summary: Native
       - name: English
-        summary: Proficient (TOEFL 102)
+        summary: Proficient (C1, TOEFL iBT MyBest 102)
       - name: German
-        summary: Basic
+        summary: Basic (A1)
 
     Interests:
       - name: Interests

@@ -4,6 +4,7 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - m4hyarm/hvu-eeg-decoding
   - m4hyarm/brain-tumor-segmentation
   - m4hyarm/Trustworthy_AI_Course_Assignments
   - m4hyarm/saliency-map-prediction

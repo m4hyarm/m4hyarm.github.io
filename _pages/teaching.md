@@ -20,4 +20,4 @@ nav_order: 6
 <br>Mentored students through machine learning, dynamical systems and stochastic processes, and supported their final projects.
 
 **Deep Neural Networks**, University of Tehran, Spring 2023
-<br>Teaching assistant with Dr. Kalhor. Created instructional videos on applying PyTorch to convolutional neural networks.
+<br>Teaching assistant with Dr. Kalhor. Created instructional videos and a [hands-on notebook](https://github.com/m4hyarm/CNN_hands-on) on applying PyTorch to convolutional neural networks.
